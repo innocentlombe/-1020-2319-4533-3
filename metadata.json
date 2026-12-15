@@ -1,0 +1,6 @@
+{
+  "name": "INNOWEAR Fashion Collection",
+  "description": "Centralized multi-branch fashion retail management, POS & offline sync, online storefront, barcode/QR inventory, and AI business intelligence across Zambia.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
